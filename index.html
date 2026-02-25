@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Facility Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Campus Facility Booking</h1>
+
+    <form id="bookingForm">
+        <label>Student Name</label>
+        <input type="text" id="name" required>
+
+        <label>Student ID</label>
+        <input type="text" id="studentId" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Facility</label>
+        <select id="facility" required>
+            <option value="">-- Select Facility --</option>
+            <option>Library</option>
+            <option>Computer Lab</option>
+            <option>Sports Hall</option>
+            <option>Auditorium</option>
+            <option>Meeting Room</option>
+        </select>
+
+        <label>Date & Time</label>
+        <input type="datetime-local" id="datetime" required>
+
+        <button type="submit">Book Facility</button>
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
